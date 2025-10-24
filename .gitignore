@@ -8,3 +8,8 @@ __pychache__/
 .venc/
 __pycache__/
 *.pyc
+.venc/
+__pycache__/
+.venv/
+__pycache__/
+*.pyc
